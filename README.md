@@ -1,8 +1,9 @@
 # 🤝 Olá, sou Rodrigo e bem-vindo(a) ao meu perfil! 🤝
 
 > 🎓 **Estudante de Desenvolvimento de Sistemas no SENAI Dendezeiros**
-> 📍 Salvador - BA | 👨‍💻 Desenvolvendo habilidades e construindo projetos
 
+
+> 📍 Salvador - BA | 
 ---
 
 ### 🛠 Tecnologias
