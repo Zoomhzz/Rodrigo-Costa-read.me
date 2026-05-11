@@ -3,7 +3,7 @@
 > 🎓 **Estudante de Desenvolvimento de Sistemas no SENAI Dendezeiros**
 
 
-> 📍 Salvador - BA | 
+> 📍 Salvador - BA 
 ---
 
 ### 🛠 Tecnologias
