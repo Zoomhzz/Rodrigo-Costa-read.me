@@ -5,31 +5,40 @@
 
 ---
 
-### 🚀 Languages and Tools:
+### 🛠 Tecnologias
 
+**Linguagens e Ferramentas:**
 <p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="spring" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
+  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
+  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring" />
+  <img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
 
 ---
 
-### 📂 Projetos em Destaque
+### 📂 Projetos
 
 * ⛽ [Posto De Gasolina](https://github.com/Zoomhzz/Posto-de-gasolina) - Sistema modular em Python para gestão de postos de combustíveis.
-* 📊 [Enterprise Core Api](https://github.com/Zoomhzz/enterprise-core-api) - API RESTful com validações robustas e tratamento de erros (Java/Spring).
-* 💻 [Logistics Management Api](https://github.com/Zoomhzz/logistics-management-api) - Controle de estoque e logística integrando Produtos e Clientes.
+* 📊 [Enterprise Core Api](https://github.com/Zoomhzz/enterprise-core-api) - API RESTful focada no setor administrativo com validações robustas.
+* 💻 [Logistics Management Api](https://github.com/Zoomhzz/logistics-management-api) - Sistema focado na cadeia de suprimentos e logística.
 
 ---
 
-### Let's connect? 🤝
+### 🌐 Onde me encontrar
 
 <p align="left">
-<a href="https://br.linkedin.com/in/rodrigo-costa-139234353" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:Rodrigocostas147@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/Zoomhzz"><img src="https://img.shields.io/github/followers/Zoomhzz?label=Follow&style=for-the-badge" /></a>
+  <a href="https://br.linkedin.com/in/rodrigo-costa-139234353" target="_blank"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:Rodrigocostas147@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://github.com/Zoomhzz"><img src="https://img.shields.io/github/followers/Zoomhzz?label=Follow&style=for-the-badge" alt="Followers" /></a>
 </p>
 
+---
 
+### 📊 Estatísticas do GitHub
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zoomhzz&layout=compact&langs_count=7&theme=dark" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Zoomhzz&show_icons=true&theme=dark&include_all_commits=true&count_private=true" />
+</p>
