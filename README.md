@@ -38,7 +38,7 @@
 
 ### 📊 Estatísticas do GitHub
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zoomhzz&layout=compact&langs_count=7&theme=dark" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Zoomhzz&show_icons=true&theme=dark&include_all_commits=true&count_private=true" />
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Zoomhzz&show_icons=true&theme=dark&include_all_commits=true&count_private=true" height="170px" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zoomhzz&layout=compact&langs_count=7&theme=dark" height="170px" />
+</div>
